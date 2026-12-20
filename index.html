@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f7fe0">
+<title>Anders' Games</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23ff5a36'/><circle cx='18' cy='46' r='11' fill='%23222'/><circle cx='46' cy='46' r='11' fill='%23222'/><path d='M10 36l6-16h26l10 16z' fill='%23ffd23f'/></svg>">
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#fff;
+    background:linear-gradient(180deg,#5db9ff 0%,#8fd3ff 45%,#7ed36a 100%);overflow-x:hidden}
+  header{text-align:center;padding:calc(env(safe-area-inset-top,0px) + 28px) 16px 10px}
+  h1{margin:0;font-size:clamp(38px,7vw,72px);font-weight:900;letter-spacing:1px;text-shadow:0 5px 0 #1f5fb8,0 10px 24px rgba(0,0,0,.25)}
+  header p{margin:8px 0 0;font-size:clamp(16px,2.2vw,22px);font-weight:700;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;max-width:1100px;margin:22px auto;padding:0 22px 40px}
+  .tile{display:block;text-decoration:none;color:#1d3b66;background:#fff;border-radius:26px;overflow:hidden;border:5px solid #fff;
+    box-shadow:0 10px 0 rgba(0,0,0,.18);transition:transform .12s}
+  .tile:active{transform:translateY(5px);box-shadow:0 5px 0 rgba(0,0,0,.18)}
+  .thumb{height:170px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#7cc8ff 0%,#bfe6ff 60%,#f2c879 60%,#e0a85a 100%);position:relative}
+  .thumb svg{width:78%;height:auto}
+  .info{padding:14px 18px 18px}
+  .info h2{margin:0 0 4px;font-size:26px;font-weight:900;color:#ff5a36}
+  .info p{margin:0;font-weight:700;color:#3d5a80}
+  .play{display:inline-block;margin-top:10px;background:linear-gradient(180deg,#7dff8a,#22b93a);color:#fff;font-weight:900;border-radius:999px;padding:8px 22px;box-shadow:0 4px 0 #178a2a}
+  .soon .thumb{background:repeating-linear-gradient(45deg,#d9ecff,#d9ecff 14px,#c9e2fb 14px,#c9e2fb 28px);font-size:64px}
+  .soon{opacity:.85}
+  .soon .info h2{color:#6b86a8}
+  footer{text-align:center;padding:10px 16px 30px;font-weight:700;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+  .cloud{position:fixed;background:#fff;border-radius:999px;opacity:.8;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="cloud" style="width:140px;height:40px;left:6%;top:14%"></div>
+<div class="cloud" style="width:100px;height:30px;right:8%;top:9%"></div>
+<header>
+  <h1>🎮 Anders' Games</h1>
+  <p>Pick a game and play! More games coming soon.</p>
+</header>
+<main class="grid">
+  <!-- Add a new game: copy one <a class="tile"> block, change the link, picture, name and description. -->
+  <a class="tile" href="drive-mad-3d/">
+    <div class="thumb">
+      <svg viewBox="0 0 300 170" aria-hidden="true">
+        <polygon points="150,102 300,102 300,150 120,150" fill="#ff8a3d"/>
+        <rect x="0" y="120" width="130" height="30" fill="#f2c879"/>
+        <g transform="translate(40,62)">
+          <rect x="0" y="18" width="90" height="22" rx="5" fill="#ff5a36"/>
+          <rect x="40" y="0" width="40" height="22" rx="5" fill="#ff5a36"/>
+          <rect x="46" y="4" width="28" height="13" rx="3" fill="#bfe9ff"/>
+          <rect x="38" y="-4" width="44" height="5" rx="2" fill="#ffd23f"/>
+          <circle cx="18" cy="44" r="17" fill="#2b2f36"/><circle cx="18" cy="44" r="8" fill="#ffd23f"/>
+          <circle cx="72" cy="44" r="17" fill="#2b2f36"/><circle cx="72" cy="44" r="8" fill="#ffd23f"/>
+        </g>
+        <rect x="262" y="40" width="5" height="64" fill="#cfd6dd"/>
+        <polygon points="267,42 296,52 267,62" fill="#ff3b3b"/>
+      </svg>
+    </div>
+    <div class="info">
+      <h2>Mad Monster Drive</h2>
+      <p>3D monster truck obstacle course. Jump ramps, dodge crashes, reach the flag!</p>
+      <span class="play">▶ PLAY</span>
+    </div>
+  </a>
+  <div class="tile soon">
+    <div class="thumb">🛠️</div>
+    <div class="info"><h2>Next game...</h2><p>Coming soon!</p></div>
+  </div>
+</main>
+<footer>Made by Anders</footer>
+</body>
+</html>
